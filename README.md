@@ -12,7 +12,7 @@ https://may-there-always-be-sunshine.space will be vacated in hope of alternativ
 
 git clone https://github.com/artem-v-shamsutdinov/past-the-war.earth
 
-git clone https://github.com/artem-v-shamsutdinov/may-there-always-be.sunshine
+git clone https://github.com/artem-v-shamsutdinov/may-there-always-be-sunshine.space
 
 git clone https://github.com/artem-v-shamsutdinov/notes
 
@@ -30,7 +30,7 @@ npx http-server
 
 )
 
-6. Navigate in your web browser to localhost port where the index page is running (for example with http-server it should be at https://localhost:8080  If nothing is running on port 8080 check the command line terminal output it should be saing:)
+6. Navigate in your web browser to localhost port where the index page is running (for example with http-server it should be at http://localhost:8080  If nothing is running on port 8080 check the command line terminal output it should be saing:)
 
 Available on:
   http://127.0.0.1:8080
